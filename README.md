@@ -1,4 +1,4 @@
-# LP Skills
+# Skillbook
 
 by Lunar Park — seventeen standalone skills, one explicit standalone shortcut (`/align`), and two explicit opt-in aliases for `/rage` (`/xqc`, `/rage-prompt`) = **20 skill folders** for AI coding, design, media, and creative agents.
 100% original work. Flat folders. Concise routers. Standard-library Python tooling. Works in an empty folder or an active repo.
@@ -14,7 +14,7 @@ by Lunar Park — seventeen standalone skills, one explicit standalone shortcut 
 One clone, one install command, one prompt. Drop `--apply` to preview first without writing anything.
 
 ```sh
-git clone https://github.com/Lunar-Park/skills.git && cd skills
+git clone https://github.com/Lunar-Park/skillbook.git && cd skillbook
 python3 -I tools/install_skills.py --runtime claude --apply
 ```
 
