@@ -1,0 +1,6 @@
+interface:
+  display_name: "True North"
+  short_description: "Check actual progress against the user’s evolving intent"
+  default_prompt: "Use $true-north to compare the current checkpoint with my requests and flag any drift."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Slide Decks"
+  short_description: "Pitch, executive, and technical slide decks with crisp 16:9 visual craft."
+  default_prompt: "Use $slide-decks to structure, write, or build a presentation deck with clear narrative pacing and 16:9 layout discipline."
+policy:
+  allow_implicit_invocation: true

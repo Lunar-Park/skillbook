@@ -1,0 +1,6 @@
+interface:
+  display_name: "Director"
+  short_description: "Structure messy requests into tasks, ownership, dependencies, approvals, and a crisp check-in"
+  default_prompt: "Use $director to break this messy request into clear tasks, ownership, dependencies, approval gates, and a short check-in without spawning agents or sending messages."
+policy:
+  allow_implicit_invocation: true

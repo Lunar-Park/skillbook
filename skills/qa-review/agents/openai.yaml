@@ -1,0 +1,6 @@
+interface:
+  display_name: "QA Review"
+  short_description: "Compare finished work with references and retest fixes"
+  default_prompt: "Use $qa-review to inspect this deliverable against the references and report a verdict."
+policy:
+  allow_implicit_invocation: true

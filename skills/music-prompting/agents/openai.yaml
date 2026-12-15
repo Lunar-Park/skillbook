@@ -1,0 +1,6 @@
+interface:
+  display_name: "Music Prompting"
+  short_description: "Turn music briefs and tagged lyrics into structured generation prompts"
+  default_prompt: "Use $music-prompting to turn this musical brief into a structured, model-agnostic generation caption with arrangement, mix texture, and explicit exclusions."
+policy:
+  allow_implicit_invocation: true

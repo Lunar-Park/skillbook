@@ -1,0 +1,6 @@
+interface:
+  display_name: "Rage Prompt (/rage-prompt)"
+  short_description: "Explicit shortcut to the shared Rage Prompt rewrite"
+  default_prompt: "Use $rage-prompt to rewrite this prompt with loud rage cadence and expert technical depth while keeping all constraints and non-escalation locks intact."
+policy:
+  allow_implicit_invocation: false

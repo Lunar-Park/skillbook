@@ -1,0 +1,6 @@
+interface:
+  display_name: "JS/TS Lint Hygiene"
+  short_description: "Eliminate JS/TS code slop and integrate fast linters cleanly"
+  default_prompt: "Use $js-ts-lint-hygiene to audit existing JS/TS lint config, catch high-signal code slop, and verify clean CI checks."
+policy:
+  allow_implicit_invocation: true

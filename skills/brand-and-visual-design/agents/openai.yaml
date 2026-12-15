@@ -1,0 +1,6 @@
+interface:
+  display_name: "Brand and Visual Design"
+  short_description: "Brand identity, visual composition, and marketing or print banner layouts."
+  default_prompt: "Use $brand-and-visual-design to define visual direction, critique composition, or lay out a marketing or print banner."
+policy:
+  allow_implicit_invocation: true

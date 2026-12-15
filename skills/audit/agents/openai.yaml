@@ -1,0 +1,6 @@
+interface:
+  display_name: "Audit"
+  short_description: "Score workflow and workspace reliability strictly from verified evidence"
+  default_prompt: "Use $audit to run a read-only, evidence-based reliability audit of this workspace and list the top blockers."
+policy:
+  allow_implicit_invocation: true

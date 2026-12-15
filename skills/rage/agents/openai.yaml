@@ -1,0 +1,6 @@
+interface:
+  display_name: "Rage Prompt"
+  short_description: "Opt-in rage prompt rewriter with expert technical deepening and strict boundaries"
+  default_prompt: "Use $rage to rewrite this prompt with loud rage cadence and expert technical depth while keeping all constraints and non-escalation locks intact."
+policy:
+  allow_implicit_invocation: false

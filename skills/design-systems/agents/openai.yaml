@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design Systems"
+  short_description: "Three-layer design tokens, W3C DTCG, scales, themes, and component specs."
+  default_prompt: "Use $design-systems to design token architecture, scales, theme parity, or component specifications."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Web Motion Video"
+  short_description: "Build deterministic HTML/SVG/Canvas motion graphics and headless renders"
+  default_prompt: "Use $web-motion-video to build deterministic frame-driven HTML/CSS/SVG/Canvas motion graphics, reusable components, and a verified headless render."
+policy:
+  allow_implicit_invocation: true

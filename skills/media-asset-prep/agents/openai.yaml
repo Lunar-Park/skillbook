@@ -1,0 +1,6 @@
+interface:
+  display_name: "Media Asset Prep"
+  short_description: "Verify media licenses and normalize video, images, and audio locally"
+  default_prompt: "Use $media-asset-prep to verify licenses, log attribution, and prepare local video, image, or audio assets with FFmpeg and ImageMagick."
+policy:
+  allow_implicit_invocation: true

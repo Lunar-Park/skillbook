@@ -1,0 +1,6 @@
+interface:
+  display_name: "Extract"
+  short_description: "Turn explicitly supplied notes into a redacted, deduped skill draft for review"
+  default_prompt: "Use $extract to turn the notes I supply into a redacted, deduplicated skill draft for review without scanning accounts or auto-installing."
+policy:
+  allow_implicit_invocation: true

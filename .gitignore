@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Run artifacts and caches (never commit inside skills)
+*.log
+score.json
+.cache/
+.env
+.env.*
+
+# Private / local-only skills kept untracked alongside public skills
+skills/_*/
+skills/.*/
+skills/*.local/
+skills-private/
