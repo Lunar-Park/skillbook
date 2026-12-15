@@ -4,7 +4,7 @@
 
 | Source | Skills |
 | --- | --- |
-| Original standalone portable skills (Lunar Park, MIT — zero imported third-party packs) | `align`, `audit`, `brand-and-visual-design`, `design-systems`, `director`, `extract`, `grill-me`, `js-ts-lint-hygiene`, `level-up`, `media-asset-prep`, `music-prompting`, `qa-review`, `rage`, `rage-prompt`, `research`, `slide-decks`, `true-north`, `ui-ux-craft`, `web-motion-video`, `xqc` |
+| Original standalone portable skills (Lunar Park, MIT — zero imported third-party packs) | `align`, `audit`, `brand-and-visual-design`, `caveman`, `design-systems`, `director`, `extract`, `grill-me`, `js-ts-lint-hygiene`, `level-up`, `media-asset-prep`, `music-prompting`, `qa-review`, `rage`, `rage-prompt`, `research`, `slide-decks`, `true-north`, `ui-ux-craft`, `web-motion-video`, `xqc` |
 
 See [NOTICES.md](NOTICES.md) for upstream inspiration credits kept strictly separate from bundled code licenses.
 

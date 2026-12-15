@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 20,
+  "count": 21,
   "skills": [
     {
       "name": "align",
@@ -43,6 +43,20 @@
       "requires": [],
       "upstream": "",
       "explicit_only": false
+    },
+    {
+      "name": "caveman",
+      "path": "skills/caveman/SKILL.md",
+      "description": "Use /caveman or $caveman explicitly for a tiny human walkthrough or a funny, blunt update that keeps the facts straight. Ordinary reviews and status requests stay in the usual voice.",
+      "summary": "Use /caveman or $caveman explicitly for a tiny human walkthrough or a funny, blunt update that keeps the facts straight.",
+      "words": 349,
+      "category": "agents",
+      "origin": "local",
+      "status": "active",
+      "scope": "public",
+      "requires": [],
+      "upstream": "",
+      "explicit_only": true
     },
     {
       "name": "design-systems",

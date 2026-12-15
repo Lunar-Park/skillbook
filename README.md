@@ -1,6 +1,6 @@
 # Skillbook
 
-by Lunar Park — seventeen standalone skills, one explicit standalone shortcut (`/align`), and two explicit opt-in aliases for `/rage` (`/xqc`, `/rage-prompt`) = **20 skill folders** for AI coding, design, media, and creative agents.
+by Lunar Park — eighteen standalone skills, one explicit standalone shortcut (`/align`), and two explicit opt-in aliases for `/rage` (`/xqc`, `/rage-prompt`) = **21 skill folders** for AI coding, design, media, and creative agents.
 100% original work. Flat folders. Concise routers. Standard-library Python tooling. Works in an empty folder or an active repo.
 
 `Claude Code` · `Codex` · `Gemini CLI` · `OpenClaw` · `MIT License` · `Python 3.9+`
@@ -68,6 +68,24 @@ Spend, tools, workers, access and authority unchanged. All approval gates remain
 
 ---
 
+## Try `/caveman` after `/rage`
+
+Type `/caveman` by itself to boil down the last exchange. Give it a goal and it walks through the shortest test a person could try. No flags. Use `$caveman` in Codex.
+
+Imagine the desktop test for the checkout bug above. Two fast clicks on slow Wi-Fi produced one order. Nobody has tested mobile or shipped the fix. Ask `/caveman Did we ship?`
+
+```text
+NO. NOTHING SHIPPED.
+ME HAMMER PAY TWICE ON DESKTOP.
+ONE COUCH.
+NO SURPRISE SECTIONAL.
+MOBILE STILL UNTESTED.
+```
+
+The voice lasts one reply unless you ask to keep it going. [Read the skill](skills/caveman/SKILL.md).
+
+---
+
 ## Quick examples across the library
 
 ### Empty-folder workflow skills (`/grill-me`, `/director`, `/extract`, `/audit`, `/level-up`, `/align`)
@@ -95,6 +113,7 @@ Every workflow skill works in a completely empty directory with zero scaffolding
 | Skill | Invocation | Reach for it when | Depth |
 | --- | --- | --- | --- |
 | [rage](skills/rage/SKILL.md) | `explicit` (`/rage`) | Rewriting a draft prompt with loud cadence, sharper domain mechanics, and strict hard locks | Voice notes + examples |
+| [caveman](skills/caveman/SKILL.md) | `explicit` (`/caveman`) | Cut a long update down to the facts or turn a goal into a tiny human walkthrough | Standalone |
 | [xqc](skills/xqc/SKILL.md) | `explicit` (`/xqc`) | Opt-in alias invoking `rage` with identical boundaries | Alias (`requires: rage`) |
 | [rage-prompt](skills/rage-prompt/SKILL.md) | `explicit` (`/rage-prompt`) | Legacy opt-in alias invoking `rage` | Alias (`requires: rage`) |
 | [grill-me](skills/grill-me/SKILL.md) | `auto` (`/grill-me`) | Stress-testing an idea one question at a time into a crisp Decision Brief (empty-folder ready) | Interview guide |
@@ -159,4 +178,4 @@ Add personal skills under `skills/_*` or `skills/*.local`, or set `metadata.scop
 
 ## License & Attribution
 
-MIT License — see [LICENSE](LICENSE). All 20 skill folders are original Lunar Park work with zero bundled third-party code or imported packs; upstream inspiration credits are recorded separately in [NOTICES.md](NOTICES.md) and [SOURCES.md](SOURCES.md).
+MIT License — see [LICENSE](LICENSE). All 21 skill folders are original Lunar Park work with zero bundled third-party code or imported packs; upstream inspiration credits are recorded separately in [NOTICES.md](NOTICES.md) and [SOURCES.md](SOURCES.md).

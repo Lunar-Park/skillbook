@@ -1,0 +1,7 @@
+interface:
+  display_name: "Caveman"
+  short_description: "Tiny words. Honest updates. One very human test."
+  default_prompt: "Use $caveman to boil this down to what matters."
+
+policy:
+  allow_implicit_invocation: false

@@ -6,7 +6,7 @@ This file keeps **bundled third-party code licenses** strictly separate from **u
 
 ## 1. Bundled or adapted third-party code and packs
 
-**None.** This distribution contains **zero** imported third-party packs, vendored skill bodies, copied templates, datasets, telemetry scripts, or third-party code. All 20 skill folders and standard-library helper tools are original Lunar Park work released under the root [LICENSE](LICENSE) (MIT).
+**None.** This distribution contains **zero** imported third-party packs, vendored skill bodies, copied templates, datasets, telemetry scripts, or third-party code. All 21 skill folders and standard-library helper tools are original Lunar Park work released under the root [LICENSE](LICENSE) (MIT).
 
 ---
 

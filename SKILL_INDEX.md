@@ -2,7 +2,7 @@
 
 # Skill Index
 
-20 portable skills. Open one `SKILL.md` only when the task matches.
+21 portable skills. Open one `SKILL.md` only when the task matches.
 
 ## Video
 
@@ -33,6 +33,7 @@
 | --- | --- | --- |
 | [align](skills/align/SKILL.md) | explicit-only | Explicit /align or $align checkpoint check comparing actual work against the user's original intent, corrections, and constraints to catch… |
 | [audit](skills/audit/SKILL.md) | auto | Run an evidence-based, read-only reliability audit of a project, workspace, or agent workflow across Context, Tools, Verification, and… |
+| [caveman](skills/caveman/SKILL.md) | explicit-only | Use /caveman or $caveman explicitly for a tiny human walkthrough or a funny, blunt update that keeps the facts straight. |
 | [director](skills/director/SKILL.md) | auto | Turn a messy, multi-part prompt or voice dump into structured tasks with clear ownership, dependencies, hard locks, approval gates, and a… |
 | [extract](skills/extract/SKILL.md) | auto | Turn explicitly supplied notes, postmortems, or transcript excerpts into a redacted, deduplicated skill draft for human review. |
 | [grill-me](skills/grill-me/SKILL.md) | auto | Interview the user one question at a time to stress-test an idea, resolve ambiguous requirements, or turn rough thoughts into a crisp… |
