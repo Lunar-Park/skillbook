@@ -1,6 +1,6 @@
 # Skillbook
 
-by Lunar Park — eighteen standalone skills, one explicit standalone shortcut (`/align`), and two explicit opt-in aliases for `/rage` (`/xqc`, `/rage-prompt`) = **21 skill folders** for AI coding, design, media, and creative agents.
+by Lunar Park · **22 standalone skills** for coding, design, media and working with agents. Install only what you use. The library also includes the `/align` shortcut and two aliases for `/rage` (`/xqc` and `/rage-prompt`).
 100% original work. Flat folders. Concise routers. Standard-library Python tooling. Works in an empty folder or an active repo.
 
 `Claude Code` · `Codex` · `Gemini CLI` · `OpenClaw` · `MIT License` · `Python 3.9+`
@@ -84,6 +84,10 @@ MOBILE STILL UNTESTED.
 
 The voice lasts one reply unless you ask to keep it going. [Read the skill](skills/caveman/SKILL.md).
 
+Need someone to check the phone? Try `/comms Draft a brief for mobile QA. No sends or code changes.`
+
+> Desktop passed. In the mobile simulator, double-tap Pay before the mock response returns. Report the revision, request count and order count. Leave the code untouched. One couch, please.
+
 ---
 
 ## Quick examples across the library
@@ -119,6 +123,17 @@ Every workflow skill works in a completely empty directory with zero scaffolding
 | [grill-me](skills/grill-me/SKILL.md) | `auto` (`/grill-me`) | Stress-testing an idea one question at a time into a crisp Decision Brief (empty-folder ready) | Interview guide |
 | [director](skills/director/SKILL.md) | `auto` (`/director`) | Turning messy multi-part prompts into tasks, ownership, dependencies, approvals, and a check-in | Breakdown patterns |
 | [extract](skills/extract/SKILL.md) | `auto` (`/extract`) | Turning explicitly supplied notes into a redacted, deduped `pending-review` skill draft | Standalone `extract_draft.py` + guide |
+
+### Working with agents
+
+| When you need to… | Use | Result |
+| --- | --- | --- |
+| Brief a teammate while keeping the job | [`/comms`](skills/comms/SKILL.md) | A precise request or result |
+| Hand the whole job to a fresh session | [`/baton`](skills/baton/SKILL.md) | A checkpoint the new owner can verify |
+| Change direction mid-project | [`/audible`](skills/audible/SKILL.md) | A map of affected work, with an [optional offline check](skills/audible/references/coverage.md) |
+| Figure out where a project went sideways | [`/halftime`](skills/halftime/SKILL.md) | The turning point, evidence and next play |
+
+Each works in one chat. Contacting teammates or starting workers needs separate permission and the right tools.
 
 ### Quality, Reliability & Research
 
@@ -178,4 +193,4 @@ Add personal skills under `skills/_*` or `skills/*.local`, or set `metadata.scop
 
 ## License & Attribution
 
-MIT License — see [LICENSE](LICENSE). All 21 skill folders are original Lunar Park work with zero bundled third-party code or imported packs; upstream inspiration credits are recorded separately in [NOTICES.md](NOTICES.md) and [SOURCES.md](SOURCES.md).
+MIT License — see [LICENSE](LICENSE). All 25 skill folders are original Lunar Park work with zero bundled third-party code or imported packs; upstream inspiration credits are recorded separately in [NOTICES.md](NOTICES.md) and [SOURCES.md](SOURCES.md).

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 21,
+  "count": 25,
   "skills": [
     {
       "name": "align",
@@ -17,11 +17,39 @@
       "explicit_only": true
     },
     {
+      "name": "audible",
+      "path": "skills/audible/SKILL.md",
+      "description": "Trace downstream impact and reassign duties when a live plan changes direction.",
+      "summary": "Trace downstream impact and reassign duties when a live plan changes direction.",
+      "words": 408,
+      "category": "agents",
+      "origin": "local",
+      "status": "active",
+      "scope": "public",
+      "requires": [],
+      "upstream": "",
+      "explicit_only": false
+    },
+    {
       "name": "audit",
       "path": "skills/audit/SKILL.md",
       "description": "Run an evidence-based, read-only reliability audit of a project, workspace, or agent workflow across Context, Tools, Verification, and Maintenance. Scores only verified evidence and works in any folder with zero special repo layout. Use qa-review for a single artifact and true-north or align for intent drift.",
       "summary": "Run an evidence-based, read-only reliability audit of a project, workspace, or agent workflow across Context, Tools, Verification, and\u2026",
       "words": 413,
+      "category": "agents",
+      "origin": "local",
+      "status": "active",
+      "scope": "public",
+      "requires": [],
+      "upstream": "",
+      "explicit_only": false
+    },
+    {
+      "name": "baton",
+      "path": "skills/baton/SKILL.md",
+      "description": "Hand off a whole job to a new owner. Verify state before transferring control.",
+      "summary": "Hand off a whole job to a new owner.",
+      "words": 341,
       "category": "agents",
       "origin": "local",
       "status": "active",
@@ -57,6 +85,20 @@
       "requires": [],
       "upstream": "",
       "explicit_only": true
+    },
+    {
+      "name": "comms",
+      "path": "skills/comms/SKILL.md",
+      "description": "Compress a worker brief or report. Keep ownership and uncertainty intact.",
+      "summary": "Compress a worker brief or report.",
+      "words": 345,
+      "category": "agents",
+      "origin": "local",
+      "status": "active",
+      "scope": "public",
+      "requires": [],
+      "upstream": "",
+      "explicit_only": false
     },
     {
       "name": "design-systems",
@@ -106,6 +148,20 @@
       "description": "Interview the user one question at a time to stress-test an idea, resolve ambiguous requirements, or turn rough thoughts into a crisp decision brief. Works in an empty folder or an existing project with zero setup.",
       "summary": "Interview the user one question at a time to stress-test an idea, resolve ambiguous requirements, or turn rough thoughts into a crisp\u2026",
       "words": 418,
+      "category": "agents",
+      "origin": "local",
+      "status": "active",
+      "scope": "public",
+      "requires": [],
+      "upstream": "",
+      "explicit_only": false
+    },
+    {
+      "name": "halftime",
+      "path": "skills/halftime/SKILL.md",
+      "description": "Review a project\u2019s turning points, budget and recovery plan. Skip routine status checks.",
+      "summary": "Review a project\u2019s turning points, budget and recovery plan.",
+      "words": 407,
       "category": "agents",
       "origin": "local",
       "status": "active",

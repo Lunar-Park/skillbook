@@ -1,0 +1,4 @@
+interface:
+  display_name: "Halftime"
+  short_description: "Study the turning point and plan the second half"
+  default_prompt: "Use $halftime. Review the project film and give me a second-half plan and speech."

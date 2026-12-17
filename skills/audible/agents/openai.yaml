@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audible"
+  short_description: "Change direction without leaving work uncovered"
+  default_prompt: "Use $audible. Trace what this change affects and propose the smallest safe pivot."

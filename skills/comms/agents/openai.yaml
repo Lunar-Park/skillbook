@@ -1,0 +1,4 @@
+interface:
+  display_name: "Comms"
+  short_description: "Send just enough context for the next correct move"
+  default_prompt: "Use $comms. Turn this exchange into one precise brief for the current worker."

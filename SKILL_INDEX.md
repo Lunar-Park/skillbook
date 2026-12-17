@@ -2,7 +2,7 @@
 
 # Skill Index
 
-21 portable skills. Open one `SKILL.md` only when the task matches.
+25 portable skills. Open one `SKILL.md` only when the task matches.
 
 ## Video
 
@@ -32,11 +32,15 @@
 | Skill | Mode | Summary |
 | --- | --- | --- |
 | [align](skills/align/SKILL.md) | explicit-only | Explicit /align or $align checkpoint check comparing actual work against the user's original intent, corrections, and constraints to catch… |
+| [audible](skills/audible/SKILL.md) | auto | Trace downstream impact and reassign duties when a live plan changes direction. |
 | [audit](skills/audit/SKILL.md) | auto | Run an evidence-based, read-only reliability audit of a project, workspace, or agent workflow across Context, Tools, Verification, and… |
+| [baton](skills/baton/SKILL.md) | auto | Hand off a whole job to a new owner. |
 | [caveman](skills/caveman/SKILL.md) | explicit-only | Use /caveman or $caveman explicitly for a tiny human walkthrough or a funny, blunt update that keeps the facts straight. |
+| [comms](skills/comms/SKILL.md) | auto | Compress a worker brief or report. |
 | [director](skills/director/SKILL.md) | auto | Turn a messy, multi-part prompt or voice dump into structured tasks with clear ownership, dependencies, hard locks, approval gates, and a… |
 | [extract](skills/extract/SKILL.md) | auto | Turn explicitly supplied notes, postmortems, or transcript excerpts into a redacted, deduplicated skill draft for human review. |
 | [grill-me](skills/grill-me/SKILL.md) | auto | Interview the user one question at a time to stress-test an idea, resolve ambiguous requirements, or turn rough thoughts into a crisp… |
+| [halftime](skills/halftime/SKILL.md) | auto | Review a project’s turning points, budget and recovery plan. |
 | [level-up](skills/level-up/SKILL.md) | auto | Identify the single highest-impact improvement to a workflow or project, choose the lowest autonomy that solves it (deleting unneeded work… |
 | [rage](skills/rage/SKILL.md) | explicit-only | Opt-in prompt rewriter invoked explicitly via /rage or $rage to turn a draft into a loud, funny 'rage prompt' upgraded with expert… |
 | [rage-prompt](skills/rage-prompt/SKILL.md) | explicit-only | Explicit /rage-prompt or $rage-prompt alias for Rage Prompt. |

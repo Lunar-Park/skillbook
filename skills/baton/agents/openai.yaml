@@ -1,0 +1,4 @@
+interface:
+  display_name: "Baton"
+  short_description: "Hand off a live job without losing ownership or state"
+  default_prompt: "Use $baton. Prepare this job for a different agent to take over."

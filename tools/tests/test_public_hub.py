@@ -30,16 +30,35 @@ class PublicHubTest(unittest.TestCase):
         data = json.loads(res.stdout)
         self.assertEqual(data["errors"], 0, data["findings"])
         self.assertEqual(data["warnings"], 0, data["findings"])
-        self.assertEqual(data["skills"], 21)
+        self.assertEqual(data["skills"], 25)
 
     def test_generated_indexes_are_current_and_original_only(self):
         res = run([sys.executable, "-I", "-B", str(ROOT / "tools" / "build_index.py"), "--check"])
         self.assertEqual(res.returncode, 0, res.stdout + res.stderr)
         cat = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(cat["skills"]), 21)
+        self.assertEqual(len(cat["skills"]), 25)
         self.assertTrue(all(row["origin"] == "local" for row in cat["skills"]))
         explicit = sorted(row["name"] for row in cat["skills"] if row.get("explicit_only"))
         self.assertEqual(explicit, ["align", "caveman", "rage", "rage-prompt", "xqc"])
+
+    def test_team_skills_copy_independently(self):
+        installer = ROOT / "tools" / "install_skills.py"
+        for name in "audible baton comms halftime".split():
+            with self.subTest(skill=name), tempfile.TemporaryDirectory() as tmp:
+                target = Path(tmp) / "skills"
+                result = run([sys.executable, "-I", "-B", str(installer), "--target",
+                              str(target), "--mode", "copy", "--skill", name, "--apply"],
+                             cwd=Path(tmp))
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertEqual(list(target.iterdir()), [target / name])
+                folder = target / name
+                self.assertFalse(folder.is_symlink())
+                files = ["SKILL.md", "agents/openai.yaml"]
+                if name == "audible":
+                    files += ["scripts/coverage.py", "references/coverage.md"]
+                for rel in files:
+                    self.assertEqual((folder / rel).read_bytes(),
+                                     (ROOT / "skills" / name / rel).read_bytes())
 
     def test_caveman_installs_alone_with_its_opt_in_policy(self):
         installer = ROOT / "tools" / "install_skills.py"
@@ -270,7 +289,7 @@ class PublicHubTest(unittest.TestCase):
             manifest = json.loads(r_dedup.stdout)
             self.assertEqual(manifest["verdict"], "UPDATE_EXISTING")
             self.assertFalse(manifest["auto_installed"])
-            self.assertEqual(manifest["checked_skills"], 21)
+            self.assertEqual(manifest["checked_skills"], 25)
             self.assertTrue((stage_out / "SKILL.draft.md").is_file())
 
 
