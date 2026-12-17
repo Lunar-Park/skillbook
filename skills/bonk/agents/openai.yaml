@@ -1,0 +1,7 @@
+interface:
+  display_name: "Bonk"
+  short_description: "Sleepy caveman. Tiny update. One big thought."
+  default_prompt: "Use $bonk to boil down the last exchange in a few quiet lines."
+
+policy:
+  allow_implicit_invocation: false

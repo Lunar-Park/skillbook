@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 25,
+  "count": 26,
   "skills": [
     {
       "name": "align",
@@ -57,6 +57,20 @@
       "requires": [],
       "upstream": "",
       "explicit_only": false
+    },
+    {
+      "name": "bonk",
+      "path": "skills/bonk/SKILL.md",
+      "description": "Only on /bonk or $bonk. Give a short, factual reply in sleepy lowercase caveman with a quiet philosophical twist.",
+      "summary": "Only on /bonk or $bonk.",
+      "words": 366,
+      "category": "agents",
+      "origin": "local",
+      "status": "active",
+      "scope": "public",
+      "requires": [],
+      "upstream": "",
+      "explicit_only": true
     },
     {
       "name": "brand-and-visual-design",

@@ -1,6 +1,6 @@
 # Skillbook
 
-by Lunar Park · **22 standalone skills** for coding, design, media and working with agents. Install only what you use. The library also includes the `/align` shortcut and two aliases for `/rage` (`/xqc` and `/rage-prompt`).
+by Lunar Park · **23 standalone skills** for coding, design, media and working with agents. Install only what you use. The library also includes the `/align` shortcut and two aliases for `/rage` (`/xqc` and `/rage-prompt`).
 100% original work. Flat folders. Concise routers. Standard-library Python tooling. Works in an empty folder or an active repo.
 
 `Claude Code` · `Codex` · `Gemini CLI` · `OpenClaw` · `MIT License` · `Python 3.9+`
@@ -84,6 +84,19 @@ MOBILE STILL UNTESTED.
 
 The voice lasts one reply unless you ask to keep it going. [Read the skill](skills/caveman/SKILL.md).
 
+## When the fire dies down
+
+Try `/bonk` after a long session. It gives you one sleepy, lowercase caveman reply. Use `$bonk` in Codex. It works on its own.
+
+> You spent six months building a tool that saves two minutes a day.
+
+```text
+two minute.
+many day.
+many minute.
+```
+
+
 Need someone to check the phone? Try `/comms Draft a brief for mobile QA. No sends or code changes.`
 
 > Desktop passed. In the mobile simulator, double-tap Pay before the mock response returns. Report the revision, request count and order count. Leave the code untouched. One couch, please.
@@ -117,6 +130,7 @@ Every workflow skill works in a completely empty directory with zero scaffolding
 | Skill | Invocation | Reach for it when | Depth |
 | --- | --- | --- | --- |
 | [rage](skills/rage/SKILL.md) | `explicit` (`/rage`) | Rewriting a draft prompt with loud cadence, sharper domain mechanics, and strict hard locks | Voice notes + examples |
+| [bonk](skills/bonk/SKILL.md) | `explicit` (`/bonk`) | A quiet, funny update that keeps the facts intact | Standalone |
 | [caveman](skills/caveman/SKILL.md) | `explicit` (`/caveman`) | Cut a long update down to the facts or turn a goal into a tiny human walkthrough | Standalone |
 | [xqc](skills/xqc/SKILL.md) | `explicit` (`/xqc`) | Opt-in alias invoking `rage` with identical boundaries | Alias (`requires: rage`) |
 | [rage-prompt](skills/rage-prompt/SKILL.md) | `explicit` (`/rage-prompt`) | Legacy opt-in alias invoking `rage` | Alias (`requires: rage`) |
@@ -193,4 +207,4 @@ Add personal skills under `skills/_*` or `skills/*.local`, or set `metadata.scop
 
 ## License & Attribution
 
-MIT License — see [LICENSE](LICENSE). All 25 skill folders are original Lunar Park work with zero bundled third-party code or imported packs; upstream inspiration credits are recorded separately in [NOTICES.md](NOTICES.md) and [SOURCES.md](SOURCES.md).
+MIT License — see [LICENSE](LICENSE). All 26 skill folders are original Lunar Park work with zero bundled third-party code or imported packs; upstream inspiration credits are recorded separately in [NOTICES.md](NOTICES.md) and [SOURCES.md](SOURCES.md).

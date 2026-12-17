@@ -2,7 +2,7 @@
 
 # Skill Index
 
-25 portable skills. Open one `SKILL.md` only when the task matches.
+26 portable skills. Open one `SKILL.md` only when the task matches.
 
 ## Video
 
@@ -35,6 +35,7 @@
 | [audible](skills/audible/SKILL.md) | auto | Trace downstream impact and reassign duties when a live plan changes direction. |
 | [audit](skills/audit/SKILL.md) | auto | Run an evidence-based, read-only reliability audit of a project, workspace, or agent workflow across Context, Tools, Verification, and… |
 | [baton](skills/baton/SKILL.md) | auto | Hand off a whole job to a new owner. |
+| [bonk](skills/bonk/SKILL.md) | explicit-only | Only on /bonk or $bonk. |
 | [caveman](skills/caveman/SKILL.md) | explicit-only | Use /caveman or $caveman explicitly for a tiny human walkthrough or a funny, blunt update that keeps the facts straight. |
 | [comms](skills/comms/SKILL.md) | auto | Compress a worker brief or report. |
 | [director](skills/director/SKILL.md) | auto | Turn a messy, multi-part prompt or voice dump into structured tasks with clear ownership, dependencies, hard locks, approval gates, and a… |
