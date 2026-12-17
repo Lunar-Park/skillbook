@@ -119,7 +119,7 @@
       "path": "skills/director/SKILL.md",
       "description": "Turn a messy, multi-part prompt or voice dump into structured tasks with clear ownership, dependencies, hard locks, approval gates, and a crisp check-in \u2014 works cleanly on a single agent with zero setup. Never implicitly spawns agents or sends external messages.",
       "summary": "Turn a messy, multi-part prompt or voice dump into structured tasks with clear ownership, dependencies, hard locks, approval gates, and a\u2026",
-      "words": 471,
+      "words": 383,
       "category": "agents",
       "origin": "local",
       "status": "active",

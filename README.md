@@ -121,7 +121,7 @@ Every workflow skill works in a completely empty directory with zero scaffolding
 | [xqc](skills/xqc/SKILL.md) | `explicit` (`/xqc`) | Opt-in alias invoking `rage` with identical boundaries | Alias (`requires: rage`) |
 | [rage-prompt](skills/rage-prompt/SKILL.md) | `explicit` (`/rage-prompt`) | Legacy opt-in alias invoking `rage` | Alias (`requires: rage`) |
 | [grill-me](skills/grill-me/SKILL.md) | `auto` (`/grill-me`) | Stress-testing an idea one question at a time into a crisp Decision Brief (empty-folder ready) | Interview guide |
-| [director](skills/director/SKILL.md) | `auto` (`/director`) | Turning messy multi-part prompts into tasks, ownership, dependencies, approvals, and a check-in | Breakdown patterns |
+| [director](skills/director/SKILL.md) | `auto` (`/director`) | Turning messy multi-part prompts into tasks, ownership, dependencies, approvals, and a check-in | [Dispatch](skills/director/references/dispatch.md) · [Huddle](skills/director/references/huddle.md) · [Playcall](skills/director/references/playcall.md) |
 | [extract](skills/extract/SKILL.md) | `auto` (`/extract`) | Turning explicitly supplied notes into a redacted, deduped `pending-review` skill draft | Standalone `extract_draft.py` + guide |
 
 ### Working with agents

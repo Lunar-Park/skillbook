@@ -13,41 +13,33 @@ metadata:
 
 # Director
 
-Untangle a sprawling request into an executable plan before work drifts or collides. Designed to work immediately on **one agent in an empty folder** — and scales cleanly if the user later chooses to delegate.
+Turn the full request into a plan one agent can follow. For ordinary work, use this page alone. Keep a simple task simple.
 
-## 1. Read the whole dump first
+## Read through the last correction
 
-Do not start executing clause 1 before reading the last sentence. A late correction ("actually, hold off on publishing") can change three earlier asks. Classify every piece into four buckets:
+Separate deliverables, questions to investigate, hard constraints and ideas for later. A late “hold off deploying” applies to every affected step. Carry the user's exact limits forward. Flag unclear names, missing inputs or conflicting instructions before relying on a guess. Leave tentative ideas parked.
 
-- **Actionable task** — concrete deliverable with a verifiable proof of done.
-- **Hard lock / constraint** — scope limits, holds, exclusions, or "do not touch" rules. Attach every shared constraint to **every** task it affects.
-- **Question / status check** — something that only needs inspection or an answer.
-- **Parked idea** — maybes, tangents, or "maybe later" thoughts. Record them explicitly so nothing gets lost, and **never** execute them unasked.
+## Plan the work
 
-Flag garbled names, missing inputs, or conflicting clauses instead of guessing.
+For a single action, name the next step and its proof in one line. For multiple tasks, use a compact table.
 
-## 2. Build the Execution Plan
-
-Produce one compact table that works identically whether one agent executes every step sequentially or the user later assigns roles:
-
-| ID | Task & proof of done | Owner | Depends on | Approval gate |
+| ID | Task and proof of done | Owner | Depends on | Approval gate |
 | --- | --- | --- | --- | --- |
-| `T1` | `<concrete deliverable + check>` | `This agent` (or `User` / `<optional role>`) | `None` | `None` / `<explicit gate>` |
+| T1 | Reproduce the duplicate order with delayed responses | This agent | Local test fixture | None |
 
-- **Default owner is `This agent` (sequential).** Never invent a fake org chart when one agent can run the sequence cleanly.
-- Put **Approval gate** on anything external, destructive, public, paid, irreversible, or genuinely ambiguous.
-- Sequence the ready work first (highest-leverage blocker or safe read-only check) while keeping gated steps explicitly parked.
+Default to **This agent**, working sequentially. Start with the highest-leverage safe check. Mark external, destructive, public, paid, irreversible or genuinely ambiguous steps with an approval gate. Distinguish existing approval from decisions still needed.
 
-## 3. Hard boundaries (no implicit delegation or outreach)
+**Never implicitly spawn agents, start background workers, send messages, open pull requests, email or deploy.** Delegation and outreach require explicit user authorization. A plan grants no permissions. Verify work against files or observed results and label unverified claims.
 
-- **Never implicitly spawn subagents, launch background workers, or send messages/PRs/emails/deploys.** Delegation and external outreach happen only when the user explicitly requests or approves them.
-- When reporting status on in-flight work, verify real local files or command outputs where available; mark unverified claims explicitly.
+## Optional help
 
-## 4. Close with a crisp Check-In
+Skip references by default. If a specific decision needs help, open only the matching guide. Then return to the plan.
 
-End with 3–5 scannable lines (readable aloud or in a terminal):
-- **Ready now:** the first safe step(s) and execution order.
-- **Waiting on you (max 3 decisions):** crisp choices with a one-line recommendation each.
-- **Parked ideas:** noted for later, untouched.
+- Need a worked example of a messy brief? [Breakdown patterns](references/breakdown-patterns.md).
+- Would extra workers speed this up? [Dispatch](references/dispatch.md).
+- Do contributors disagree about the same result? [Huddle](references/huddle.md).
+- Does the team need a sequence for an agreed plan? [Playcall](references/playcall.md).
 
-See [Breakdown patterns](references/breakdown-patterns.md) for handling conflicting corrections, solo-versus-delegated handoffs, and worked examples.
+## Check in
+
+For a multi-part plan, close in 3–5 short lines. Give the first safe step, up to three decisions with a recommendation for each, and anything parked. Omit empty categories.
